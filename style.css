@@ -1,0 +1,49 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.header {
+    background-color: #FFCFD1;
+    height: 20vh;
+}
+
+.footer {
+    background-color: #FFECB5;
+    height: 20vh;
+}
+
+.aside {
+    background-color: #E0BEE5;
+    flex-grow: 1;
+    display: flex;
+
+
+}
+
+.nav {
+    background-color: #BBDFFA;
+    height: 20vh;
+}
+
+.article {
+    background-color: #DCEEC8;
+    height: 40vh;
+
+}
+
+.container {
+    height: 60vh;
+    display: flex;
+}
+
+.wrapper {
+    flex-grow: 4;
+
+}
+.flex {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
